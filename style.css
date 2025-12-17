@@ -1,0 +1,117 @@
+.navbar-default
+{
+	background-color:#F3F0FA!important;
+	border-color:#F3D88D;
+    padding-bottom:10px;
+	padding-top:10px;
+}
+.navbar-nav>li>a {
+	padding-top:10px!important;
+	padding-bottom:10px!important;
+	line-height:20px;
+	color:aqua!important;
+}
+.navbar{
+	margin-bottom:0!important;
+}
+.navbar-default .navbar-nav>.active>a
+{
+	background-color:transparent!important;
+}
+
+	
+.icon-barr
+{
+	background-color:white;
+	margin-top:20px;
+	margin-left:50px;
+}
+
+@media (min-width: 768px) {
+  .col-sm-1-5,
+  .col-md-1-5 {
+    width: 12.5%; 
+    float: left;
+  }
+}
+
+@media (max-width: 767px) {
+  .icon-barr .col-xs-3 {
+    width: 25%;
+    float: left;
+  }
+}
+.tag {
+   position: absolute;
+  top: 20px;        
+  left: 25px;        
+  background:white;  
+  padding: 5px 10px; 
+  font-weight: bold;
+  font-size: 14px;
+  transform: rotate(-45deg);  
+  border-radius: 6px;          
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+
+  
+}
+.hover-img {
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.hover-img:hover {
+  filter: brightness(85%);
+  transform: scale(1.05);
+}
+.t{
+	padding:20px;
+	border-radius:30px;
+	
+}
+
+.service-item
+{
+	display:inline; 
+    margin-left:50px;
+    
+}
+
+.week
+{
+	display:inline;	
+	font-size:20px;
+}
+.header{
+	text-align:center;
+}	
+.explore
+{
+	text-align:center;
+}
+.tablet
+{
+	margin-top:100px;
+}
+.bottom{
+	text-align:center;
+}
+.tablet
+{
+	background-color:#CDD6E2;
+	padding-top:40px;
+	
+}
+.header
+{
+	text-align:center;
+}
+.contactpage-side
+{
+	background-color:#BDE4E5;
+	text-align:center;
+	border-radius:10px;
+	padding-top:20px;
+	
+}
